@@ -2,6 +2,8 @@
 
 Sora-style media wall that loads every image/video from a folder, displays in a randomized irregular grid, and autoplays videos silently.
 
+https://rip-sora-web.vercel.app
+
 ## Local use
 
 ```bash
