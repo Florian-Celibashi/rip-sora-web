@@ -1,9 +1,0 @@
-{
-  "name": "rip-sora-web",
-  "private": true,
-  "scripts": {
-    "build": "npm run sync-media && rm -rf public && mkdir -p public && cp -R index.html styles.css app.js media public/",
-    "sync-media": "./scripts/sync-media.sh",
-    "deploy": "npm run build && vercel --prod"
-  }
-}
