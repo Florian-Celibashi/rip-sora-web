@@ -1,0 +1,12 @@
+{
+  "recoveredAt": "2026-03-08T19:22:56Z",
+  "project": "rip-sora-web",
+  "projectId": "prj_TxMJDFlMU8hnDYZ4VO9OUJHgUUnH",
+  "deploymentId": "dpl_5gjzr2x8FsQwmusN5tdBu8wKDRPs",
+  "deploymentUrl": "https://rip-sora-nlh9gq7rs-florians-projects-4e53b626.vercel.app",
+  "readyState": "READY",
+  "source": "cli",
+  "filesRecovered": 178,
+  "uniqueBlobs": 91,
+  "bytesRecovered": 678063492
+}
